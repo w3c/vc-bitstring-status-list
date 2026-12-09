@@ -1,0 +1,103 @@
+{
+  "@context": {
+    "@protected": true,
+    "BitstringStatusList": {
+      "@context": {
+        "@protected": true,
+        "encodedList": "https://www.w3.org/ns/credentials/status#encodedList",
+        "statusPurpose": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusPurpose",
+          "@type": "http://www.w3.org/2001/XMLSchema#string"
+        },
+        "ttl": {
+          "@id": "https://www.w3.org/ns/credentials/status#ttl",
+          "@type": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      "@id": "https://www.w3.org/ns/credentials/status#BitstringStatusList"
+    },
+    "BitstringStatusListCredential": "https://www.w3.org/ns/credentials/status#BitstringStatusListCredential",
+    "BitstringStatusListEntry": {
+      "@context": {
+        "@protected": true,
+        "statusListCredential": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusListCredential",
+          "@type": "@id"
+        },
+        "statusListIndex": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusListIndex",
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+        },
+        "statusMessage": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusMessage",
+          "@type": "@id"
+        },
+        "statusPurpose": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusPurpose",
+          "@type": "http://www.w3.org/2001/XMLSchema#string"
+        },
+        "statusReference": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusReference",
+          "@type": "@id"
+        },
+        "statusSize": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusSize",
+          "@type": "http://www.w3.org/2001/XMLSchema#positiveInteger"
+        }
+      },
+      "@id": "https://www.w3.org/ns/credentials/status#BitstringStatusListEntry"
+    },
+    "BitstringStatusMessage": {
+      "@context": {
+        "@protected": true,
+        "message": {
+          "@id": "https://www.w3.org/ns/credentials/status#message",
+          "@type": "http://www.w3.org/2001/XMLSchema#string"
+        },
+        "status": {
+          "@id": "https://www.w3.org/ns/credentials/status#status",
+          "@type": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      "@id": "https://www.w3.org/ns/credentials/status#BitstringStatusMessage"
+    },
+    "TerseBitstringStatusListEntry": {
+      "@context": {
+        "@protected": true,
+        "statusListCredential": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusListCredential",
+          "@type": "@id"
+        },
+        "statusListIndex": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusListIndex",
+          "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger"
+        },
+        "statusMessage": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusMessage",
+          "@type": "@id"
+        },
+        "statusPurpose": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusPurpose",
+          "@type": "http://www.w3.org/2001/XMLSchema#string"
+        },
+        "statusReference": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusReference",
+          "@type": "@id"
+        },
+        "statusSize": {
+          "@id": "https://www.w3.org/ns/credentials/status#statusSize",
+          "@type": "http://www.w3.org/2001/XMLSchema#positiveInteger"
+        },
+        "terseStatusListBaseUrl": {
+          "@id": "https://www.w3.org/ns/credentials/status#terseStatusListBaseUrl",
+          "@type": "@id"
+        },
+        "terseStatusListIndex": {
+          "@id": "https://www.w3.org/ns/credentials/status#terseStatusListIndex",
+          "@type": "http://www.w3.org/2001/XMLSchema#unsignedInt"
+        }
+      },
+      "@id": "https://www.w3.org/ns/credentials/status#TerseBitstringStatusListEntry"
+    }
+  }
+}
