@@ -1691,6 +1691,43 @@ that have received a credential from the same geographic region.
     </section>
 
     <section class="informative">
+      <h3>Group Privacy Over Time</h3>
+
+      <p>
+The group privacy that a status list gives a [=holder=] depends on how many
+other [=verifiable credentials=] that use the same status list could be the one
+being checked at the time of the check, not on the length of the bitstring.
+When one status list holds [=verifiable credentials=] that remain valid for very
+different lengths of time, that number changes over time. For example, if a
+status list holds 10,000 [=verifiable credentials=], 9,999 of which expire after
+30 days and one of which remains valid for ten years, the group that the
+long-lived [=verifiable credential=] belongs to shrinks from 10,000 to one after
+the others expire.
+      </p>
+
+      <p>
+The group also shrinks when [=verifiers=] check a status only for some of the
+[=verifiable credentials=] that use a status list. For example, if every
+driver's license uses a status list, but [=verifiers=] check a "restricted
+driver" status only for holders under a certain age, the group for those checks
+is the holders under that age, not every holder whose credential uses the
+status list.
+      </p>
+
+      <p>
+[=Issuers=] are advised to consider how long the [=verifiable credentials=]
+that share a status list remain valid, and how [=verifiers=] are expected to
+check them, rather than relying on the length of the bitstring as a measure of
+group privacy. Placing [=verifiable credentials=] with similar validity periods
+in the same status list, or reissuing long-lived [=verifiable credentials=] with
+a new status list entry as described in Section
+[[[#monitoring-status-lists]]], can reduce how much group privacy degrades over
+time. Similarly, a status list that has only just been created gives little
+group privacy to the first [=verifiable credentials=] that use it.
+      </p>
+    </section>
+
+    <section class="informative">
       <h3>Unnecessary Correlation</h3>
 
       <p>
